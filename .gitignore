@@ -1,0 +1,14 @@
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.aws/
+credentials
+*.pem
+*.key
+model.joblib
+.ipynb_checkpoints/
